@@ -1,44 +1,34 @@
-# Turn-Based Combat System — Circular Linked List Edition
+# Turn-Based Combat System
 
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp)
-![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
+A small C# console application targeting **.NET 8**. It simulates a battle started by entering a hero name and then delegates the encounter to the BattleSystem class.
 
-A C# console-based tactical combat simulation between a player-controlled hero and procedurally generated enemies. The project focuses on object-oriented design and data-structure-driven turn management.
+## How it works
+- Program.cs asks for the hero's name.
+- BattleSystem coordinates the encounter.
+- Character is the base model; Hero and Enemy represent combat participants.
+- The project uses .NET collections and object-oriented programming to model the battle.
 
-## Core Concepts
-- **Circular turn rotation:** Uses a LinkedList-based sequence to cycle through active characters.
-- **Dynamic removal:** Defeated characters are removed from the active combat list.
-- **Battle history:** Defeated enemies are stored in a separate list for a final summary.
-- **Polymorphism:** A shared Character base type is extended by Hero and Enemy.
-- **LINQ:** Used for filtering and selecting valid targets.
-- **Randomized encounters:** Enemy count and stats vary between sessions.
+## Technology
+- C#, .NET 8
+- Console application
+- Object-oriented programming and collection types
 
-## Tech Stack
-- C#
-- .NET 8
-- Object-Oriented Programming
-- LinkedList&lt;T&gt; and List&lt;T&gt;
-- LINQ
+## Run locally
+### Requirements
+- .NET 8 SDK
+- Windows, macOS or Linux
 
-## Project Structure
-```text
-Turn_BasedCombat/
-├── Core/
-│   └── BattleSystem.cs
-├── Model/
-│   ├── Character.cs
-│   ├── Hero.cs
-│   └── Enemy.cs
-└── Program.cs
-```
-
-## Run
-1. Install the .NET 8 SDK.
-2. Clone the repository:
+### Steps
+1. Clone:
    ```bash
    git clone https://github.com/ahmadyoussefabuhassan/Turn-BasedCombatSystem.git
+   cd Turn-BasedCombatSystem
    ```
-3. Open the project in Visual Studio or run `dotnet run` from the project directory.
+2. Run:
+   ```bash
+   dotnet run --project Turn-BasedCombat/Turn-BasedCombat.csproj
+   ```
 
 ---
-Author: Ahmad Youssef Abu Hassan.
+
+Maintainer: Ahmad Youssef Abu Hassan.
